@@ -47,16 +47,6 @@ redirect_from:
       <div class="publication-details"><span class="picture-book-mark" aria-hidden="true">🧸</span> <a href="{{ '/files/counting-problems-for-babies.pdf' | relative_url }}">Counting Problems for Babies</a> — A picture-book introduction to counting complexity.</div>
     </li>
   </ol>
-  <details class="more-work">
-    <summary>More work</summary>
-    <ol class="publication-list publication-list--secondary" start="4">
-      <li class="publication">
-        <div class="publication-title">Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning</div>
-        <div class="publication-authors">Yilin Zou, <strong>Chenghua Liu</strong>, Chenglong Wu, and Fanghua Jiang. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
-        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.15631">arXiv</a></div>
-      </li>
-    </ol>
-  </details>
 </section>
 
 <section class="home-section rising-sea-section" aria-labelledby="rising-sea-title">
@@ -66,11 +56,11 @@ redirect_from:
   </div>
 
   <nav class="research-filters" aria-label="Filter papers by research area" hidden>
-    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">25</span></button>
-    <button type="button" data-research-filter="quantum" aria-pressed="false">Quantum <span class="research-count">5</span></button>
-    <button type="button" data-research-filter="combinatorics" aria-pressed="false">Combinatorics &amp; complexity <span class="research-count">8</span></button>
+    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">30</span></button>
+    <button type="button" data-research-filter="quantum" aria-pressed="false">Quantum <span class="research-count">6</span></button>
+    <button type="button" data-research-filter="combinatorics" aria-pressed="false">Combinatorics &amp; complexity <span class="research-count">9</span></button>
     <button type="button" data-research-filter="algorithms" aria-pressed="false">Algorithms &amp; optimization <span class="research-count">10</span></button>
-    <button type="button" data-research-filter="simpler" aria-pressed="false">Simpler proofs <span class="research-count">2</span></button>
+    <button type="button" data-research-filter="ml" aria-pressed="false">Learning <span class="research-count">5</span></button>
   </nav>
   <div class="research-group" data-research-group="quantum" role="region" aria-labelledby="research-quantum-title">
     <h3 class="research-group-title" id="research-quantum-title">Quantum computing</h3>
@@ -79,6 +69,12 @@ redirect_from:
       <div class="publication-title">A Dichotomy for Exact Quantum Circuit <span class="publication-title-tail">Amplitudes {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.22899">arXiv</a> · <a href="https://github.com/liuchliuch/exact-quantum-circuit-amplitudes-lean">Lean</a> · <a href="https://arxiv.org/pdf/2611.22899">PDF</a></div>
+    </li>
+
+      <li class="publication">
+      <div class="publication-title">A Simplified Proof of PARITY ∉ <span class="publication-title-tail">QAC<sup>0</sup> {% include pinkyak-mark.html tooltip=true %}</span></div>
+      <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
+      <div class="publication-details">Preprint · <a href="https://eccc.weizmann.ac.il/report/2026/258/">ECCC</a></div>
     </li>
 
       <li class="publication">
@@ -120,6 +116,12 @@ redirect_from:
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.24735">arXiv</a> · <a href="https://github.com/r13n-group/erdos-1111-lean">Lean</a></div>
       </li>
+
+      <li class="publication">
+      <div class="publication-title">A Simplified Proof of the FPRAS for Counting Perfect <span class="publication-title-tail">Matchings {% include pinkyak-mark.html tooltip=true %}</span></div>
+      <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
+      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.26803">arXiv</a></div>
+    </li>
 
       <li class="publication">
       <div class="publication-title">A Dichotomy for Planar Graph Homomorphisms with Nonnegative <span class="publication-title-tail">Weights {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
@@ -222,20 +224,38 @@ redirect_from:
       </li>
     </ol>
   </div>
-  <div class="research-group" data-research-group="simpler" role="region" aria-labelledby="research-simpler-title">
-    <h3 class="research-group-title" id="research-simpler-title">Simpler proofs</h3>
+  <div class="research-group" data-research-group="ml" role="region" aria-labelledby="machine-learning-title">
+    <h3 class="research-group-title" id="machine-learning-title">Machine learning</h3>
     <ol class="publication-list">
       <li class="publication">
-      <div class="publication-title">A Simplified Proof of the FPRAS for Counting Perfect <span class="publication-title-tail">Matchings {% include pinkyak-mark.html tooltip=true %}</span></div>
-      <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.26803">arXiv</a></div>
-    </li>
+        <div class="publication-title">The Exact Cost of Additive Contamination in Distribution Learning</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Hanyu Li. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
+        <div class="publication-details">AAAI 2027</div>
+      </li>
 
       <li class="publication">
-      <div class="publication-title">A Simplified Proof of PARITY ∉ <span class="publication-title-tail">QAC<sup>0</sup> {% include pinkyak-mark.html tooltip=true %}</span></div>
-      <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://eccc.weizmann.ac.il/report/2026/258/">ECCC</a></div>
-    </li>
+        <div class="publication-title">The Exact Polynomial Price of Moment-Order Adaptation in Heavy-Tailed Bandits</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Hanyu Li. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
+        <div class="publication-details">AAAI 2027</div>
+      </li>
+
+      <li class="publication">
+        <div class="publication-title">Beyond the Uniform Cube: Dimension-Independent Certificate Finding under Boolean Product Distributions</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Hanyu Li. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
+        <div class="publication-details">AAAI 2027</div>
+      </li>
+
+      <li class="publication">
+        <div class="publication-title">Forward-KL Risk Bounds for Conjugate MAP at Every Sample Size</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Hanyu Li. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
+        <div class="publication-details">AAAI 2027</div>
+      </li>
+
+      <li class="publication">
+        <div class="publication-title">Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning</div>
+        <div class="publication-authors">Yilin Zou, <strong>Chenghua Liu</strong>, Chenglong Wu, and Fanghua Jiang. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
+        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.15631">arXiv</a></div>
+      </li>
     </ol>
   </div>
 </section>
@@ -265,7 +285,7 @@ redirect_from:
     <li class="publication">
       <div class="publication-title">Quantum Composite Hypothesis Testing with Small Error</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Qisheng Wang. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
-      <div class="publication-details"><a href="https://neurips.cc/virtual/2026/poster/155745">NeurIPS 2026</a></div>
+      <div class="publication-details"><a class="venue-link" href="https://neurips.cc/virtual/2026/poster/155745">NeurIPS 2026</a> · <a href="https://arxiv.org/abs/2611.39646">arXiv</a></div>
     </li>
 
     <li class="publication">
