@@ -19,8 +19,22 @@ redirect_from:
 
 <section class="home-section" aria-labelledby="about-title">
   <h2 id="about-title">About</h2>
-  <p>I received my B.Sc. in Computer Science and Technology, with a minor in Statistics, from Tsinghua University. My research interests included quantum computing, algorithms, and complexity.</p>
-  <p>Recently, my research focus has shifted to large language models, and I am currently conducting research at <a class="mimo-link" href="https://mimo.xiaomi.com/" rel="external" aria-label="MiMo official website"><span>MiMo</span></a>. I am interested in auto-research, post-training, and—more importantly—<strong>safe</strong> self-improvement (beyond my current research).</p>
+  <p>I received my B.Sc. in Computer Science and Technology, with a minor in Statistics, from Tsinghua University. My earlier research was in theoretical computer science, particularly quantum computing, algorithms, and complexity.</p>
+  <p>Since June 2026, I have been working on large language models at <a class="mimo-link" href="https://mimo.xiaomi.com/" rel="external" aria-label="MiMo official website"><span>MiMo</span></a>. My research focuses on advancing model intelligence, particularly in mathematics and science, and on recursive self-improvement.</p>
+
+  <details class="about-essay">
+    <summary aria-describedby="essay-title-note">
+      <em>“When The Party Is Over, I Miss My Dear Porn Star”</em> <time datetime="2026-12">December 2026</time>
+      <span id="essay-title-note" class="essay-tooltip" role="tooltip">Mathematics, like sex, is not a spectator sport.<small>Title from a song by my little airport</small></span>
+    </summary>
+    <div class="about-essay-body">
+      <p>In July, I thought GPT-5.6 Sol was about as good at mathematics as a top PhD student. Five months later, after the proofs of the Riemann hypothesis and the emergence of arithmetic tensor geometry, an entirely new theory developed with AI, I’d put the best models well beyond any human mathematician. Almost every hard problem I know of seems either solved or within reach. My collaborators and I were lucky enough to solve a few we cared about along the way (see Rising Sea).</p>
+      <p>Reading through OpenAI’s 722 manuscripts on October 6, I kept coming across familiar problems. I’d burned through tokens and repeatedly redesigned my harness trying to solve them. OpenAI’s internal model seemed to do it effortlessly. It felt as though thousands of us were spending a hundred times the compute to simulate a single call to an oracle that already existed. I stopped sampling for a while.</p>
+      <p>With better public models, we can now get proofs we wouldn’t have dreamed of a few months ago. Understanding a proof often takes far, far, far longer than finding one. But if we can’t understand what we’ve proved, we can’t go any further.</p>
+    </div>
+  </details>
+
+  <p>My current interests are <em><span class="interest-term" tabindex="0" aria-describedby="arcadia-note">Arcadia<span role="tooltip" id="arcadia-note">A quiet life</span></span> and <span class="interest-term" tabindex="0" aria-describedby="apocalypse-note">the apocalypse<span role="tooltip" id="apocalypse-note">AI safety</span></span>.</em></p>
 </section>
 
 <section class="home-section works-days-section" aria-labelledby="works-days-title">

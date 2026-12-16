@@ -371,6 +371,44 @@ body.mondrian-home {
   margin-top: 0.65rem;
 }
 
+.about-essay {
+  margin-block: 0.65rem;
+}
+
+.about-essay > summary {
+  position: relative;
+  width: fit-content;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.about-essay > summary::marker {
+  color: #666;
+  font-size: 0.8em;
+}
+
+.about-essay time {
+  margin-left: 0.65em;
+  color: #666;
+  font-size: 0.82em;
+  white-space: nowrap;
+}
+
+.about-essay > summary:hover em,
+.about-essay > summary:focus-visible em {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+.about-essay-body {
+  margin: 0.5rem 0 0.9rem 0.25rem;
+  padding-left: 1rem;
+  border-left: 1px solid rgba(17, 17, 17, 0.25);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
 .works-days-section + .rising-sea-section {
   margin-top: 1.5rem;
 }
@@ -1076,6 +1114,16 @@ body.mondrian-home {
   background: rgba(152, 99, 69, 0.065);
 }
 
+.interest-term {
+  position: relative;
+  white-space: nowrap;
+  cursor: help;
+}
+
+.interest-term [role="tooltip"] {
+  font-style: normal;
+}
+
 .rip-mark {
   position: relative;
   cursor: help;
@@ -1083,6 +1131,8 @@ body.mondrian-home {
   text-underline-offset: 0.15em;
 }
 
+.essay-tooltip,
+.interest-term [role="tooltip"],
 .order-mark::after,
 .rip-mark::after,
 .pinkarc-mark[data-tooltip]::after,
@@ -1093,7 +1143,6 @@ body.mondrian-home {
   bottom: calc(100% + 0.45rem);
   left: 50%;
   padding: 0.32rem 0.48rem;
-  content: attr(data-order);
   visibility: hidden;
   opacity: 0;
   pointer-events: none;
@@ -1111,6 +1160,26 @@ body.mondrian-home {
     opacity 140ms ease,
     transform 180ms ease,
     visibility 140ms ease;
+}
+
+.order-mark::after {
+  content: attr(data-order);
+}
+
+.essay-tooltip {
+  width: max-content;
+  max-width: 100%;
+  padding: 0.35rem 0.6rem;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+  white-space: normal;
+}
+
+.essay-tooltip small {
+  display: block;
+  color: #ddd;
+  font-size: 0.6875rem;
 }
 
 .rip-mark::after {
@@ -1147,6 +1216,10 @@ body.mondrian-home {
   transform: translateY(0);
 }
 
+.about-essay > summary:hover .essay-tooltip,
+.about-essay > summary:focus-visible .essay-tooltip,
+.interest-term:hover [role="tooltip"],
+.interest-term:focus-visible [role="tooltip"],
 .order-mark:hover::after,
 .rip-mark:hover::after,
 .rip-mark:focus-visible::after {
@@ -1269,6 +1342,8 @@ body.mondrian-home {
   .interest-reveal__content,
   .mimo-link::before,
   .repository-link,
+  .essay-tooltip,
+  .interest-term [role="tooltip"],
   .order-mark::after,
   .rip-mark::after {
     transition: none;
