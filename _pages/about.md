@@ -65,13 +65,17 @@ redirect_from:
 
 <section class="home-section rising-sea-section" aria-labelledby="rising-sea-title">
   <div class="section-heading">
-    <h2 id="rising-sea-title">Rising Sea {% include pinkarc-mark.html %}</h2>
+    <h2 id="rising-sea-title">Rising Sea <span class="rising-sea-marks">
+      {% include pinkarc-mark.html %}
+      {% include pinkfold-mark.html tooltip=true %}
+      {% include pinkyak-mark.html tooltip=true %}
+    </span></h2>
     <a class="repository-link" href="{{ '/repository.html' | relative_url }}">Repository <span aria-hidden="true">→</span></a>
   </div>
 
   <nav class="research-filters" aria-label="Filter papers by research area" hidden>
-    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">30</span></button>
-    <button type="button" data-research-filter="quantum" aria-pressed="false">Quantum <span class="research-count">6</span></button>
+    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">32</span></button>
+    <button type="button" data-research-filter="quantum" aria-pressed="false">Quantum <span class="research-count">8</span></button>
     <button type="button" data-research-filter="combinatorics" aria-pressed="false">Combinatorics &amp; complexity <span class="research-count">9</span></button>
     <button type="button" data-research-filter="algorithms" aria-pressed="false">Algorithms &amp; optimization <span class="research-count">10</span></button>
     <button type="button" data-research-filter="ml" aria-pressed="false">Learning <span class="research-count">5</span></button>
@@ -80,37 +84,49 @@ redirect_from:
     <h3 class="research-group-title" id="research-quantum-title">Quantum computing</h3>
     <ol class="publication-list">
       <li class="publication">
-      <div class="publication-title">A Dichotomy for Exact Quantum Circuit <span class="publication-title-tail">Amplitudes {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">A Dichotomy for Approximating Quantum Circuit Output Probabilities</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
+        <div class="publication-details">Preprint · <a href="https://github.com/liuchliuch/amplitude-norm-dichotomy-lean">Lean</a> · <a href="{{ '/files/amplitude-norm-dichotomy.pdf' | relative_url }}">PDF</a></div>
+      </li>
+
+      <li class="publication">
+        <div class="publication-title">A Dichotomy for Additive Estimation of Quantum Circuit Probabilities</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
+        <div class="publication-details">Preprint · <a href="https://github.com/liuchliuch/additive-dichotomy-lean">Lean</a> · <a href="{{ '/files/additive-dichotomy.pdf' | relative_url }}">PDF</a></div>
+      </li>
+
+      <li class="publication">
+      <div class="publication-title">A Dichotomy for Exact Quantum Circuit Amplitudes</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.22899">arXiv</a> · <a href="https://github.com/liuchliuch/exact-quantum-circuit-amplitudes-lean">Lean</a> · <a href="https://arxiv.org/pdf/2611.22899">PDF</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">A Simplified Proof of PARITY ∉ <span class="publication-title-tail">QAC<sup>0</sup> {% include pinkyak-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">A Simplified Proof of PARITY ∉ QAC<sup>0</sup></div>
       <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://eccc.weizmann.ac.il/report/2026/258/">ECCC</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">Simultaneously Query-Optimal Quantum Linear-System <span class="publication-title-tail">Algorithm {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">Simultaneously Query-Optimal Quantum Linear-System Algorithm</div>
       <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details"><a class="venue-link" href="https://qipconference.org/2027/accepted-papers/">QIP 2027 (Contributed talk)</a> · <a href="https://arxiv.org/abs/2609.33686">arXiv</a> · <a href="https://github.com/liuchliuch/optimal-qls-lean">Lean</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">A Generalized Stein Lemma for Quantum <span class="publication-title-tail">Channels {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">A Generalized Stein Lemma for Quantum Channels</div>
       <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.30762">arXiv</a> · <a href="https://github.com/liuchliuch/generalized-channel-stein-lean">Lean</a> · <a href="https://arxiv.org/pdf/2609.30762">PDF</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">Quantum Channel Stein’s Lemma with an Exponential Strong <span class="publication-title-tail">Converse {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">Quantum Channel Stein’s Lemma with an Exponential Strong Converse</div>
       <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.27196">arXiv</a> · <a href="https://github.com/liuchliuch/quantum-channel-stein-lean">Lean</a> · <a href="https://arxiv.org/pdf/2609.27196">PDF</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">Quantum Behaviors Are Not <span class="publication-title-tail">Semialgebraic {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">Quantum Behaviors Are Not Semialgebraic</div>
       <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details"><a class="venue-link" href="https://qipconference.org/2027/accepted-papers/">QIP 2027 (Contributed talk)</a> · <a href="https://arxiv.org/abs/2609.18865">arXiv</a> · <a href="https://github.com/liuchliuch/nonsemialgebraic-quantum-behaviors-lean">Lean</a></div>
     </li>
@@ -120,55 +136,55 @@ redirect_from:
     <h3 class="research-group-title" id="research-combinatorics-title">Combinatorics &amp; complexity</h3>
     <ol class="publication-list">
       <li class="publication">
-        <div class="publication-title">Separating Kolmogorov–Loveland randomness from Martin–Löf <span class="publication-title-tail">randomness {% include pinkarc-mark.html %}</span></div>
+        <div class="publication-title">Separating Kolmogorov–Loveland randomness from Martin–Löf randomness</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.31004">arXiv</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">A disproof of the El-Zahar–Erdős <span class="publication-title-tail">conjecture {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">A disproof of the El-Zahar–Erdős conjecture</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.24735">arXiv</a> · <a href="https://github.com/r13n-group/erdos-1111-lean">Lean</a></div>
       </li>
 
       <li class="publication">
-      <div class="publication-title">A Simplified Proof of the FPRAS for Counting Perfect <span class="publication-title-tail">Matchings {% include pinkyak-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">A Simplified Proof of the FPRAS for Counting Perfect Matchings</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.26803">arXiv</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">A Dichotomy for Planar Graph Homomorphisms with Nonnegative <span class="publication-title-tail">Weights {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">A Dichotomy for Planar Graph Homomorphisms with Nonnegative Weights</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.05412">arXiv</a> · <a href="https://github.com/liuchliuch/planar-homomorphisms-lean">Lean</a> · <a href="https://arxiv.org/pdf/2610.05412">PDF</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">Hidden Circuits and Exact Counting in Ordered <span class="publication-title-tail">Graphs {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">Hidden Circuits and Exact Counting in Ordered Graphs</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.18132">arXiv</a> · <a href="https://github.com/liuchliuch/hidden-circuits-lean">Lean</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">A Full Complexity Dichotomy for Complex-Valued Boolean Holant <span class="publication-title-tail">Problems {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">A Full Complexity Dichotomy for Complex-Valued Boolean Holant Problems</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong>, Boning Meng, and Juqiu Wang. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.00081">arXiv</a> · <a href="https://github.com/liuchliuch/holant-dichotomy-lean">Lean</a> · <a href="https://arxiv.org/pdf/2610.00081">PDF</a> · <a href="{{ '/holant-comic.html' | relative_url }}"><span aria-hidden="true">💬</span> Comic</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">When Matchgate Base Collapse <span class="publication-title-tail">Fails {% include pinkarc-mark.html %}</span></div>
+      <div class="publication-title">When Matchgate Base Collapse Fails</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.00079">arXiv</a> · <a href="https://arxiv.org/pdf/2610.00079">PDF</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">A Dichotomy for Complex Boolean Holant with Binary <span class="publication-title-tail">Disequality {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">A Dichotomy for Complex Boolean Holant with Binary Disequality</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.00219">arXiv</a> · <a href="https://github.com/liuchliuch/holant-binary-disequality-lean">Lean</a></div>
     </li>
 
       <li class="publication">
-      <div class="publication-title">From Block Orthogonality to Decidability in Complex-Weighted Counting <span class="publication-title-tail">CSP {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">From Block Orthogonality to Decidability in Complex-Weighted Counting CSP</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2608.14845">arXiv</a> · <a href="https://github.com/liuchliuch/complex-csp-decidability-lean">Lean</a></div>
     </li>
@@ -178,61 +194,61 @@ redirect_from:
     <h3 class="research-group-title" id="research-algorithms-title">Algorithms &amp; optimization</h3>
     <ol class="publication-list">
       <li class="publication">
-        <div class="publication-title">The Gvozdenović–Laurent neighborhood bound for the stability <span class="publication-title-tail">number {% include pinkarc-mark.html %}</span></div>
+        <div class="publication-title">The Gvozdenović–Laurent neighborhood bound for the stability number</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://hexagonmath.org/2611.01074v1">Hexagon</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">Tight Bounds for Differentially Private Cut <span class="publication-title-tail">Release {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">Tight Bounds for Differentially Private Cut Release</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.19538">arXiv</a> · <a href="https://github.com/liuchliuch/dp-cut-release-lean">Lean</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">Approximating Combinatorial Contracts with Arbitrary <span class="publication-title-tail">Costs {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">Approximating Combinatorial Contracts with Arbitrary Costs</div>
         <div class="publication-authors">Xiaotie Deng, Hanyu Li, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">SOSA 2027 · <a href="https://arxiv.org/abs/2609.35803">arXiv</a> · <a href="https://github.com/liuchliuch/combinatorial-contracts-lean">Lean</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">Cardinality-Constrained Randomized Assortments with Balanced Market <span class="publication-title-tail">Share {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">Cardinality-Constrained Randomized Assortments with Balanced Market Share</div>
         <div class="publication-authors">Xiaotie Deng, Hanyu Li, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.35802">arXiv</a> · <a href="https://github.com/liuchliuch/balanced-assortments-lean">Lean</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">Exact Hill Shares Are Simultaneous <span class="publication-title-tail">Guarantees {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">Exact Hill Shares Are Simultaneous Guarantees</div>
         <div class="publication-authors">Bo Li, Hanyu Li, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.35801">arXiv</a> · <a href="https://github.com/liuchliuch/exact-hill-shares-lean">Lean</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">Optimal Covariance Inflation under Gaussian <span class="publication-title-tail">Tilts {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">Optimal Covariance Inflation under Gaussian Tilts</div>
         <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.08930">arXiv</a> · <a href="https://github.com/liuchliuch/gaussian-tilt-covariance-lean">Lean</a></div>
       </li>
 
       <li class="publication">
-      <div class="publication-title">Bounded Relative Boundary Implies Narrow DNF <span class="publication-title-tail">Approximation {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+      <div class="publication-title">Bounded Relative Boundary Implies Narrow DNF Approximation</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
       <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.00240">arXiv</a> · <a href="https://github.com/liuchliuch/narrow-dnf-lean">Lean</a></div>
     </li>
 
       <li class="publication">
-        <div class="publication-title">Independent Set Discovery on Biclique-Free Graphs Is Fixed-Parameter <span class="publication-title-tail">Tractable {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">Independent Set Discovery on Biclique-Free Graphs Is Fixed-Parameter Tractable</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.27837">arXiv</a> · <a href="https://github.com/liuchliuch/independent-set-discovery-lean">Lean</a> · <a href="https://arxiv.org/pdf/2609.27837">PDF</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">Lower Bounds for Domination-Type Problems Parameterized by <span class="publication-title-tail">Rank-Width {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">Lower Bounds for Domination-Type Problems Parameterized by Rank-Width</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2608.18854">arXiv</a> · <a href="https://github.com/liuchliuch/rankwidth-domination-lean">Lean</a></div>
       </li>
 
       <li class="publication">
-        <div class="publication-title">A Correlation-Gap Bound for Nonlinear Gaussian <span class="publication-title-tail">PCA {% include pinkarc-mark.html %} {% include pinkfold-mark.html tooltip=true %}</span></div>
+        <div class="publication-title">A Correlation-Gap Bound for Nonlinear Gaussian PCA</div>
         <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2607.15035">arXiv</a> · <a href="https://github.com/liuchliuch/gaussian-pca-lean">Lean</a></div>
       </li>
@@ -265,12 +281,13 @@ redirect_from:
         <div class="publication-details">AAAI 2027</div>
       </li>
 
-      <li class="publication">
-        <div class="publication-title">Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning</div>
+      <li class="publication" aria-describedby="motion-priors-note">
+        <div class="publication-title">Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning<sup class="paper-note-mark" aria-hidden="true">†</sup></div>
         <div class="publication-authors">Yilin Zou, <strong>Chenghua Liu</strong>, Chenglong Wu, and Fanghua Jiang. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
         <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.15631">arXiv</a></div>
       </li>
     </ol>
+    <p class="paper-note" id="motion-priors-note"><span aria-hidden="true">†</span> <em>Unharnessed.</em></p>
   </div>
 </section>
 

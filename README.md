@@ -30,9 +30,9 @@ CountingLib 的页面来源、预览与更新约定见 [维护说明](docs/count
 
 全文生成、固定链接和样式维护见 [Repository 维护说明](docs/repository.md)。
 
-PinkArc / PinkFold 的文案与开发状态在 `_pages/about.md` 中维护。PinkArc 的 Design 使用原生 `<details>`，默认折叠，入口紧接介绍末尾；无需 JavaScript。PinkArc 项目名称旁的图标通过 `tooltip=false` 关闭提示，Rising Sea 标题及论文旁的图标保留 “Powered by PinkArc” 提示。图标位置在主页样式中按项目名称、栏目标题和论文标题分别设置。
+Rising Sea 只在栏目标题旁展示一次 PinkArc、PinkFold 和 PinkYak 图标，支持悬停和键盘聚焦查看说明。在 `_pages/about.md` 新增论文时，标题只写论文名，作者后的 A/C 标识和资源链接仍逐篇维护。
 
-PinkYak 接在 PinkFold 后，沿用相同的状态和 Design 折叠样式。`images/pinkyak.svg` 来自已确认的 `pinkyak-approved.svg`（设计对话 `01a13d4f-c9c9-7913-b796-65adb26cc45a`），保留原始路径与颜色，收紧 viewBox 留白，并添加同色圆角描边以增强小尺寸下的线条。名称旁的图标不添加悬停提示；论文标题后通过 `tooltip=true` 显示 “Refined with PinkYak”，支持悬停和键盘聚焦。
+Works & Days 的 Harness Design 在 `_includes/harness-design.html` 中维护。`images/pinkyak.svg` 来自已确认的 `pinkyak-approved.svg`（设计对话 `01a13d4f-c9c9-7913-b796-65adb26cc45a`），保留原始路径与颜色，收紧 viewBox 留白，并添加同色圆角描边以增强小尺寸下的线条。
 
 ## 本地预览
 

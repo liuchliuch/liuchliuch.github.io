@@ -850,6 +850,26 @@ body.mondrian-home {
   font-weight: 700;
 }
 
+.paper-note-mark {
+  margin-left: 0.15em;
+  color: #674777;
+  font-size: 0.78em;
+  line-height: 0;
+}
+
+.research-group .paper-note {
+  display: flex;
+  gap: 0.35em;
+  margin: 0.7rem 0 0 1.2rem;
+  color: #65615b;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.paper-note > span {
+  color: #674777;
+}
+
 .works-days-section .publication-title a {
   text-decoration: none;
 }
@@ -954,57 +974,57 @@ body.mondrian-home {
   vertical-align: 0.04em;
 }
 
-.publication-title-tail {
-  white-space: nowrap;
+.rising-sea-marks {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.125em;
+  font-size: 1rem;
+  vertical-align: -0.25em;
 }
 
-.pinkarc-mark,
-.pinkfold-mark,
-.pinkyak-mark,
+.rising-sea-marks > span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 1.375em;
+  height: 1.375em;
+}
+
+.rising-sea-marks [data-tooltip] {
+  cursor: help;
+}
+
+/* Equalize visible heights across the three different SVG viewBoxes. */
+.rising-sea-marks .pinkarc-mark img {
+  width: 1.375em;
+  height: 1.375em;
+  transform: translateY(0.04em);
+}
+
+.rising-sea-marks .pinkfold-mark img {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+.rising-sea-marks .pinkyak-mark img {
+  width: 1.2em;
+  height: 1.05em;
+}
+
 .countinglib-mark {
   position: relative;
+  top: -1px;
   display: inline-flex;
   width: 1.25em;
   height: 1.25em;
   margin-left: 0.12em;
-  vertical-align: calc(-0.22em - 2px);
+  vertical-align: calc(-0.22em - 1px);
 }
 
-.pinkfold-mark,
-.countinglib-mark {
-  top: -1px;
-}
-
-.pinkarc-mark[data-tooltip],
-.pinkfold-mark[data-tooltip],
-.pinkyak-mark[data-tooltip] {
-  cursor: help;
-}
-
-.pinkarc-mark img,
-.pinkfold-mark img,
-.pinkyak-mark img,
 .countinglib-mark img {
   display: block;
   width: 100%;
   height: 100%;
-}
-
-.works-days-section .pinkarc-mark,
-.works-days-section .pinkfold-mark,
-.works-days-section .countinglib-mark {
-  vertical-align: calc(-0.22em - 1px);
-}
-
-.pinkyak-mark {
-  width: 1.5em;
-  height: 1.3em;
-  vertical-align: -0.25em;
-}
-
-#rising-sea-title .pinkarc-mark {
-  font-size: 1rem;
-  vertical-align: -0.22em;
 }
 
 .more-work {
@@ -1194,15 +1214,7 @@ body.mondrian-home {
 .pinkarc-mark[data-tooltip]::after,
 .pinkfold-mark[data-tooltip]::after,
 .pinkyak-mark[data-tooltip]::after {
-  right: 0;
-  left: auto;
   content: attr(data-tooltip);
-  transform: translateY(4px);
-}
-
-#rising-sea-title .pinkarc-mark[data-tooltip]::after {
-  right: auto;
-  left: 0;
 }
 
 .pinkarc-mark[data-tooltip]:hover::after,
@@ -1210,12 +1222,7 @@ body.mondrian-home {
 .pinkfold-mark[data-tooltip]:hover::after,
 .pinkfold-mark[data-tooltip]:focus::after,
 .pinkyak-mark[data-tooltip]:hover::after,
-.pinkyak-mark[data-tooltip]:focus::after {
-  visibility: visible;
-  opacity: 1;
-  transform: translateY(0);
-}
-
+.pinkyak-mark[data-tooltip]:focus::after,
 .about-essay > summary:hover .essay-tooltip,
 .about-essay > summary:focus-visible .essay-tooltip,
 .interest-term:hover [role="tooltip"],
