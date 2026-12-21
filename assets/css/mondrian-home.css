@@ -1250,8 +1250,16 @@ body.mondrian-home {
   border-bottom-width: 2px;
 }
 
-.publication-details a.venue-link {
+.publication-details a.venue-link,
+.publication-details a.credit-link {
   border-bottom: none;
+}
+
+@media (hover: hover) {
+  .publication-details a.credit-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.14em;
+  }
 }
 
 .mondrian-home :focus-visible {

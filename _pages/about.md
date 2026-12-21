@@ -74,9 +74,9 @@ redirect_from:
   </div>
 
   <nav class="research-filters" aria-label="Filter papers by research area" hidden>
-    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">32</span></button>
+    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">35</span></button>
     <button type="button" data-research-filter="quantum" aria-pressed="false">Quantum <span class="research-count">8</span></button>
-    <button type="button" data-research-filter="combinatorics" aria-pressed="false">Combinatorics &amp; complexity <span class="research-count">9</span></button>
+    <button type="button" data-research-filter="combinatorics" aria-pressed="false">Combinatorics &amp; complexity <span class="research-count">12</span></button>
     <button type="button" data-research-filter="algorithms" aria-pressed="false">Algorithms &amp; optimization <span class="research-count">10</span></button>
     <button type="button" data-research-filter="ml" aria-pressed="false">Learning <span class="research-count">5</span></button>
   </nav>
@@ -86,19 +86,19 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">A Dichotomy for Approximating Quantum Circuit Output Probabilities</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-        <div class="publication-details">Preprint · <a href="https://github.com/liuchliuch/amplitude-norm-dichotomy-lean">Lean</a> · <a href="{{ '/files/amplitude-norm-dichotomy.pdf' | relative_url }}">PDF</a></div>
+        <div class="publication-details">Preprint · <a href="{{ '/files/amplitude-norm-dichotomy.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/amplitude-norm-dichotomy-lean">Lean</a></div>
       </li>
 
       <li class="publication">
         <div class="publication-title">A Dichotomy for Additive Estimation of Quantum Circuit Probabilities</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-        <div class="publication-details">Preprint · <a href="https://github.com/liuchliuch/additive-dichotomy-lean">Lean</a> · <a href="{{ '/files/additive-dichotomy.pdf' | relative_url }}">PDF</a></div>
+        <div class="publication-details">Preprint · <a href="{{ '/files/additive-dichotomy.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/additive-dichotomy-lean">Lean</a></div>
       </li>
 
       <li class="publication">
       <div class="publication-title">A Dichotomy for Exact Quantum Circuit Amplitudes</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.22899">arXiv</a> · <a href="https://github.com/liuchliuch/exact-quantum-circuit-amplitudes-lean">Lean</a> · <a href="https://arxiv.org/pdf/2611.22899">PDF</a></div>
+      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.22899">arXiv</a> · <a href="https://github.com/liuchliuch/exact-quantum-circuit-amplitudes-lean">Lean</a></div>
     </li>
 
       <li class="publication">
@@ -116,13 +116,13 @@ redirect_from:
       <li class="publication">
       <div class="publication-title">A Generalized Stein Lemma for Quantum Channels</div>
       <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.30762">arXiv</a> · <a href="https://github.com/liuchliuch/generalized-channel-stein-lean">Lean</a> · <a href="https://arxiv.org/pdf/2609.30762">PDF</a></div>
+      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.30762">arXiv</a> · <a href="https://github.com/liuchliuch/generalized-channel-stein-lean">Lean</a></div>
     </li>
 
       <li class="publication">
       <div class="publication-title">Quantum Channel Stein’s Lemma with an Exponential Strong Converse</div>
       <div class="publication-authors">Minbo Gao, Zhengfeng Ji, and <strong>Chenghua Liu</strong>. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.27196">arXiv</a> · <a href="https://github.com/liuchliuch/quantum-channel-stein-lean">Lean</a> · <a href="https://arxiv.org/pdf/2609.27196">PDF</a></div>
+      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.27196">arXiv</a> · <a href="https://github.com/liuchliuch/quantum-channel-stein-lean">Lean</a></div>
     </li>
 
       <li class="publication">
@@ -138,7 +138,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">Separating Kolmogorov–Loveland randomness from Martin–Löf randomness</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.31004">arXiv</a></div>
+        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2611.31004">arXiv</a> · <a href="https://github.com/bjoernkjoshanssen/klr">Lean</a> (formalized by <a class="credit-link" href="https://math.hawaii.edu/wordpress/bjoern/" rel="external">Bjørn Kjos-Hanssen</a>)</div>
       </li>
 
       <li class="publication">
@@ -154,9 +154,27 @@ redirect_from:
     </li>
 
       <li class="publication">
+        <div class="publication-title">A Holant<sup>∗</sup> Dichotomy for a Single Real Symmetric Ternary Signature on Arbitrary Finite Domains</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
+        <div class="publication-details">Preprint · <a href="{{ '/files/holant-arbitrary-domain.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/holant-arbitrary-domain-lean">Lean</a></div>
+      </li>
+
+      <li class="publication">
+        <div class="publication-title">Exact Counting Dichotomies for Temporal and Permutation CSPs</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
+        <div class="publication-details">Preprint · <a href="{{ '/files/temporal-counting.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/temporal-counting-lean">Lean</a></div>
+      </li>
+
+      <li class="publication">
+        <div class="publication-title">A Complexity Dichotomy for Counting Matrices with Prescribed Margins</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
+        <div class="publication-details">Preprint · <a href="{{ '/files/counting-matrices.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/margin-counting-lean">Lean</a></div>
+      </li>
+
+      <li class="publication">
       <div class="publication-title">A Dichotomy for Planar Graph Homomorphisms with Nonnegative Weights</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.05412">arXiv</a> · <a href="https://github.com/liuchliuch/planar-homomorphisms-lean">Lean</a> · <a href="https://arxiv.org/pdf/2610.05412">PDF</a></div>
+      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.05412">arXiv</a> · <a href="https://github.com/liuchliuch/planar-homomorphisms-lean">Lean</a></div>
     </li>
 
       <li class="publication">
@@ -168,13 +186,13 @@ redirect_from:
       <li class="publication">
       <div class="publication-title">A Full Complexity Dichotomy for Complex-Valued Boolean Holant Problems</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong>, Boning Meng, and Juqiu Wang. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.00081">arXiv</a> · <a href="https://github.com/liuchliuch/holant-dichotomy-lean">Lean</a> · <a href="https://arxiv.org/pdf/2610.00081">PDF</a> · <a href="{{ '/holant-comic.html' | relative_url }}"><span aria-hidden="true">💬</span> Comic</a></div>
+      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.00081">arXiv</a> · <a href="https://github.com/liuchliuch/holant-dichotomy-lean">Lean</a> · <a href="{{ '/holant-comic.html' | relative_url }}"><span aria-hidden="true">💬</span> Comic</a></div>
     </li>
 
       <li class="publication">
       <div class="publication-title">When Matchgate Base Collapse Fails</div>
       <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.00079">arXiv</a> · <a href="https://arxiv.org/pdf/2610.00079">PDF</a></div>
+      <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2610.00079">arXiv</a> · <a href="https://github.com/liuchliuch/matchgate-width-lean">Lean</a></div>
     </li>
 
       <li class="publication">
@@ -238,7 +256,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">Independent Set Discovery on Biclique-Free Graphs Is Fixed-Parameter Tractable</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.27837">arXiv</a> · <a href="https://github.com/liuchliuch/independent-set-discovery-lean">Lean</a> · <a href="https://arxiv.org/pdf/2609.27837">PDF</a></div>
+        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2609.27837">arXiv</a> · <a href="https://github.com/liuchliuch/independent-set-discovery-lean">Lean</a></div>
       </li>
 
       <li class="publication">
