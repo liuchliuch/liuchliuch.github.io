@@ -284,7 +284,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">The Exact Polynomial Price of Moment-Order Adaptation in Heavy-Tailed Bandits</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Hanyu Li. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
-        <div class="publication-details">AAAI 2027</div>
+        <div class="publication-details">AAAI 2027 (Oral)</div>
       </li>
 
       <li class="publication">
@@ -296,7 +296,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">Forward-KL Risk Bounds for Conjugate MAP at Every Sample Size</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Hanyu Li. <abbr class="order-mark" data-order="Contribution order" aria-label="Contribution order">C</abbr></div>
-        <div class="publication-details">AAAI 2027</div>
+        <div class="publication-details">AAAI 2027 (Oral)</div>
       </li>
 
       <li class="publication" aria-describedby="motion-priors-note">
