@@ -74,9 +74,9 @@ redirect_from:
   </div>
 
   <nav class="research-filters" aria-label="Filter papers by research area" hidden>
-    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">35</span></button>
+    <button type="button" data-research-filter="all" aria-pressed="true">All <span class="research-count">36</span></button>
     <button type="button" data-research-filter="quantum" aria-pressed="false">Quantum <span class="research-count">8</span></button>
-    <button type="button" data-research-filter="combinatorics" aria-pressed="false">Combinatorics &amp; complexity <span class="research-count">12</span></button>
+    <button type="button" data-research-filter="combinatorics" aria-pressed="false">Combinatorics &amp; complexity <span class="research-count">13</span></button>
     <button type="button" data-research-filter="algorithms" aria-pressed="false">Algorithms &amp; optimization <span class="research-count">10</span></button>
     <button type="button" data-research-filter="ml" aria-pressed="false">Learning <span class="research-count">5</span></button>
   </nav>
@@ -135,6 +135,12 @@ redirect_from:
   <div class="research-group" data-research-group="combinatorics" role="region" aria-labelledby="research-combinatorics-title">
     <h3 class="research-group-title" id="research-combinatorics-title">Combinatorics &amp; complexity</h3>
     <ol class="publication-list">
+      <li class="publication">
+        <div class="publication-title">Reflected Entropy and the Holant Dichotomy</div>
+        <div class="publication-authors"><strong>Chenghua Liu</strong>.</div>
+        <div class="publication-details">Preprint · <a href="{{ '/files/reflected-entropy-and-the-holant-dichotomy.pdf' | relative_url }}">PDF</a></div>
+      </li>
+
       <li class="publication">
         <div class="publication-title">Separating Kolmogorov–Loveland randomness from Martin–Löf randomness</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
