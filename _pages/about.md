@@ -162,7 +162,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">A Holant<sup>∗</sup> Dichotomy for a Single Real Symmetric Ternary Signature on Arbitrary Finite Domains</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-        <div class="publication-details">Preprint · <a href="{{ '/files/holant-arbitrary-domain.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/holant-arbitrary-domain-lean">Lean</a></div>
+        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2612.34529">arXiv</a> · <a href="https://github.com/liuchliuch/holant-arbitrary-domain-lean">Lean</a></div>
       </li>
 
       <li class="publication">
@@ -174,7 +174,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">A Complexity Dichotomy for Counting Matrices with Prescribed Margins</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-        <div class="publication-details">Preprint · <a href="{{ '/files/counting-matrices.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/margin-counting-lean">Lean</a></div>
+        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2612.34544">arXiv</a> · <a href="https://github.com/liuchliuch/margin-counting-lean">Lean</a></div>
       </li>
 
       <li class="publication">
