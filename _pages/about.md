@@ -168,7 +168,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">Exact Counting Dichotomies for Temporal and Permutation CSPs</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong> and Boning Meng. <abbr class="order-mark" data-order="Alphabetical order" aria-label="Alphabetical order">A</abbr></div>
-        <div class="publication-details">Preprint · <a href="{{ '/files/temporal-counting.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/liuchliuch/temporal-counting-lean">Lean</a></div>
+        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2612.45250">arXiv</a> · <a href="https://github.com/liuchliuch/temporal-counting-lean">Lean</a></div>
       </li>
 
       <li class="publication">
