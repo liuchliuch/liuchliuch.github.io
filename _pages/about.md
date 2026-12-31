@@ -26,8 +26,7 @@ redirect_from:
     <summary aria-describedby="essay-title-note">
       <em>“Dee, It May All End Tomorrow”</em> <time datetime="2026-12">December 2026</time>
       <span id="essay-title-note" class="essay-tooltip" role="tooltip">
-        <small>A song from the album</small>
-        <strong>The OK Thing to Do on Sunday Afternoon Is to Toddle in the Zoo</strong>
+        <small>From <cite>The OK Thing to Do on Sunday Afternoon Is to Toddle in the Zoo</cite></small>
         <small>by my little airport</small>
       </span>
     </summary>

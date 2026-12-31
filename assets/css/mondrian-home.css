@@ -1188,7 +1188,7 @@ body.mondrian-home {
 
 .essay-tooltip {
   width: max-content;
-  max-width: 100%;
+  max-width: calc(100% + 4.5rem);
   padding: 0.35rem 0.6rem;
   line-height: 1.45;
   text-align: center;
