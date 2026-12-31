@@ -142,7 +142,7 @@ redirect_from:
       <li class="publication">
         <div class="publication-title">Reflected Entropy and the Holant Dichotomy</div>
         <div class="publication-authors"><strong>Chenghua Liu</strong>.</div>
-        <div class="publication-details">Preprint · <a href="{{ '/files/reflected-entropy-and-the-holant-dichotomy.pdf' | relative_url }}">PDF</a></div>
+        <div class="publication-details">Preprint · <a href="https://arxiv.org/abs/2612.48959">arXiv</a></div>
       </li>
 
       <li class="publication">
