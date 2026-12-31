@@ -24,8 +24,12 @@ redirect_from:
 
   <details class="about-essay">
     <summary aria-describedby="essay-title-note">
-      <em>“When The Party Is Over, I Miss My Dear Porn Star”</em> <time datetime="2026-12">December 2026</time>
-      <span id="essay-title-note" class="essay-tooltip" role="tooltip">Mathematics, like sex, is not a spectator sport.<small>Title from a song by my little airport</small></span>
+      <em>“Dee, It May All End Tomorrow”</em> <time datetime="2026-12">December 2026</time>
+      <span id="essay-title-note" class="essay-tooltip" role="tooltip">
+        <small>A song from the album</small>
+        <strong>The OK Thing to Do on Sunday Afternoon Is to Toddle in the Zoo</strong>
+        <small>by my little airport</small>
+      </span>
     </summary>
     <div class="about-essay-body">
       <p>In July, I thought GPT-5.6 Sol was about as good at mathematics as a top PhD student. Five months later, after the proofs of the Riemann hypothesis and the emergence of arithmetic tensor geometry, an entirely new theory developed with AI, I’d put the best models well beyond any human mathematician. Almost every hard problem I know of seems either solved or within reach. My collaborators and I were lucky enough to solve a few we cared about along the way (see Rising Sea).</p>
